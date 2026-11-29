@@ -18,4 +18,4 @@ SonicDE's power service, handling screen brightness, battery, sleep and power-sa
 ## 6.8.0 (2026-10-20)
 
 - Streamlined for SonicDE's X11 desktop: Wayland support has been removed.
-- Behind the scenes: updated to build against SonicDE 6.8.0, developer tooling support and a version number update.
+- Behind the scenes: developer tooling support.
