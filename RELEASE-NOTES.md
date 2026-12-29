@@ -2,7 +2,7 @@
 
 SonicDE's power service, handling screen brightness, battery, sleep and power-saving settings.
 
-## Unreleased
+## 6.8.4 (2026-12-29)
 
 - The dark mode switch in the brightness widget now switches between Silver Light and Silver Dark by default, instead of Breeze.
 
